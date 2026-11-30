@@ -1,9 +1,8 @@
 /* eslint-disable max-lines */
 
 /**
- * @typedef { import("../types/plugins").SanityBuildPluginEntity } SanityBuildPluginEntity
- * @typedef { import("../types/plugins").SanityPluginLookup } SanityPluginLookup
  * @typedef { import("../../types/plugins").SanityBuildPluginEntity } SanityBuildPluginEntity
+ * @typedef { import("../../types/plugins").SanityPluginLookup } SanityPluginLookup
  */
 
 import test from 'ava'
